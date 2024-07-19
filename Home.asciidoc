@@ -1,1 +1,31 @@
 Welcome to the mapbox-offline-server wiki!
+
+# 常见瓦片地址
+
+## 高德地图
+* 高德卫星影像：https://webst01.is.autonavi.com/appmaptile?style=6&x={x}&y={y}&z={z}
+* 高德大字体电子地图：http://wprd04.is.autonavi.com/appmaptile?lang=zh_cn&size=1&style=7&x={x}&y={y}&z={z}
+* 高德路网：https://wprd01.is.autonavi.com/appmaptile?x={x}&y={y}&z={z}&lang=zh_cn&size=1&scl=2&style=8<ype=11
+* 高德路网带地名：https://wprd01.is.autonavi.com/appmaptile?lang=zh_cn&size=1&scale=1&style=8&x={x}&y={y}&z={z}
+
+## 腾讯地图
+* 腾讯电子地图：https://rt1.map.gtimg.com/tile?z={z}&x={x}&y={y}&styleid=0&version=256
+
+## Arcgis
+* 冷色主题：
+
+https://services.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/WMTS/tile/1.0.0/Canvas_World_Light_Gray_Base/default/default028mm/{z}/{y}/{x}/
+
+* 暗黑主题：
+
+https://services.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/WMTS/tile/1.0.0/Canvas_World_Dark_Gray_Base/default/default028mm/{z}/{y}/{x}/
+
+* 地形渲染：  
+
+https://services.arcgisonline.com/ArcGIS/rest/services/NatGeo_World_Map/MapServer/tile/{z}/{y}/{x}
+https://services.arcgisonline.com/ArcGIS/rest/services/USA_Topo_Maps/MapServer/tile/{z}/{y}/{x}
+
+* 海洋渲染：
+
+https://server.arcgisonline.com/ArcGIS/rest/services/Ocean/World_Ocean_Base/MapServer/tile/{z}/{y}/{x}
+
