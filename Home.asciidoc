@@ -32,3 +32,6 @@ https://server.arcgisonline.com/ArcGIS/rest/services/Ocean/World_Ocean_Base/MapS
 # 2. 地图样式
 地图配色可以参考如下开源项目 
 https://github.com/NatEvatt/awesome-mapbox-gl-styles
+
+# 3. 字体文件
+https://github.com/korywka/fonts.pbf
