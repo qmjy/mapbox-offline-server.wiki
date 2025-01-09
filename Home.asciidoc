@@ -33,6 +33,10 @@ https://services.arcgisonline.com/ArcGIS/rest/services/USA_Topo_Maps/MapServer/t
 
 https://server.arcgisonline.com/ArcGIS/rest/services/Ocean/World_Ocean_Base/MapServer/tile/{z}/{y}/{x}
 
+## 1.5 Openstreetmap(Arcgis)
+https://esri.maps.arcgis.com/apps/View/index.html?appid=d6b18a2e774c4959ba855f6ac90952a2
+
+
 # 2. 地图样式
 地图配色可以参考如下开源项目 
 https://github.com/NatEvatt/awesome-mapbox-gl-styles
