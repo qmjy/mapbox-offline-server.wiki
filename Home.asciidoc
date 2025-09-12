@@ -1,5 +1,7 @@
 欢迎使用 mapbox-offline-server 百科，在这里将为大家提供地图调测资源!
 
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/qmjy/mapbox-offline-server)
+
 # 1. 常见瓦片地址
 
 ## 1.1 高德地图
